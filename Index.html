@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Animation</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    /* Sabse aasan: CSS yahi merge kar di hai */
+    :root {
+      --color-pink: #feecea;
+      --color-text-pink: #ff7882;
+    }
+    body { background-color: var(--color-pink); font-family: 'Arial', sans-serif; text-align: center; margin: 0; overflow-x: hidden; }
+    .content { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; }
+    .main-img { width: 180px; height: 180px; border-radius: 50%; border: 5px solid #fff; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+    h1 { color: var(--color-text-pink); margin-top: 20px; font-size: 2.5rem; }
+    .dob { font-size: 1.2rem; color: #555; }
+    .btn-surprise { background: var(--color-text-pink); color: white; border: none; padding: 15px 30px; border-radius: 50px; font-size: 1.1rem; margin-top: 20px; cursor: pointer; }
+    
+    /* Balloons Animation */
+    .balloon { position: absolute; bottom: -100px; animation: fly 10s infinite ease-in; opacity: 0.8; z-index: -1; }
+    @keyframes fly {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-120vh); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="content">
+    <img src="https://i.ibb.co/6R2nC3H/img.png" class="main-img"> 
+    <img src="https://i.ibb.co/vYVn5YQ/hat.png" width="80" style="margin-top: -220px; margin-left: -70px;">
+    
+    <h1>Happy Birthday</h1>
+    <div class="dob">05 May 2008</div>
+    
+    <button class="btn-surprise" id="openBtn">Open Surprise <i class="fa-solid fa-heart"></i></button>
+
+    <img src="https://i.ibb.co/GvXk2H1/balloon1.png" class="balloon" style="left: 10%; width: 60px;">
+    <img src="https://i.ibb.co/YyYn8X0/balloon2.png" class="balloon" style="left: 80%; animation-delay: 3s; width: 60px;">
+  </div>
+
+  <script>
+    let datetxt = "05 May 2008";
+    let message = "You are a very special person! Happy Birthday! 💕";
+
+    document.getElementById('openBtn').addEventListener('click', function() {
+      alert(message);
+    });
+  </script>
+</body>
+</html>
